@@ -4,7 +4,7 @@ This project has no external issue tracker. We use a lightweight local scheme, *
 as the source of "real" ticket IDs required by the branch-naming convention. Increment the
 counter for each new ticket; record it here before creating its branch.
 
-**Next free ID:** ALRT-29
+**Next free ID:** ALRT-30
 
 | Ticket | Title | Branch | Status |
 |--------|-------|--------|--------|
@@ -36,3 +36,4 @@ counter for each new ticket; record it here before creating its branch.
 | ALRT-26 | macOS release asset — package unsigned universal `.app`/`.dmg` in the release pipeline; advertise macOS on the downloads site | `feat/ALRT-26-macos-release` | Merged |
 | ALRT-27 | Release-derived versioning — drop the committed VERSION file + version-bump race; derive the next version from the latest published release; bake it into the binary so the product reports its own version (`--version` + Settings footer) | `feat/ALRT-27-tag-derived-versioning` | Merged |
 | ALRT-28 | Per-platform release trains — allow platforms (Linux/macOS/Windows) to diverge on patch versions instead of one flat lockstep version (per-platform tags/tracks). Deferred; revisit when a platform needs an independent hotfix cadence. | _(unstarted)_ | Backlog |
+| ALRT-29 | serde_json advisories — `Cargo.lock` pinned 1.0.150, which three RustSec advisories apply to (RUSTSEC-2026-0649 `RawValue` validation bypass, RUSTSEC-2026-0650 stack overflow on untrusted input, RUSTSEC-2026-0659); bump to 1.0.157 | `bugfix/ALRT-29-serde-json-advisories` | In Review |
